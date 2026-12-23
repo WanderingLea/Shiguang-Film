@@ -1,0 +1,8 @@
+{
+  "pageMs": 520,
+  "filmMs": 620,
+  "coverMs": 1000,
+  "easing": "cubic-bezier(.3,.05,.2,1)",
+  "transport": "mechanical",
+  "decorations": [{"select":".sg-feed-indicator","duration":620,"frames":[{"opacity":0.2,"transform":"translateX(0)"},{"opacity":1,"transform":"translateX(24px)"},{"opacity":0.2,"transform":"translateX(0)"}]}]
+}

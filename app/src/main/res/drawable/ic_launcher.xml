@@ -1,0 +1,405 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Back layer: 35mm perforated film strip emerging diagonally behind top edge (real punched-out transparent sprocket holes) -->
+    <group
+        android:pivotX="54"
+        android:pivotY="28"
+        android:rotation="-6.2">
+
+        <!-- Warm chestnut-amber film strip body with 6 real transparent sprocket perforations -->
+        <path
+            android:fillType="evenOdd"
+            android:pathData="M15.5,8h77a4.5,4.5 0,0 1,4.5 4.5v25.5h-86v-25.5a4.5,4.5 0,0 1,4.5 -4.5z M22.0,12.2h4.0a1.2,1.2 0,0 1,1.2 1.2v3.0a1.2,1.2 0,0 1,-1.2 1.2h-4.0a1.2,1.2 0,0 1,-1.2 -1.2v-3.0a1.2,1.2 0,0 1,1.2 -1.2z M34.0,12.2h4.0a1.2,1.2 0,0 1,1.2 1.2v3.0a1.2,1.2 0,0 1,-1.2 1.2h-4.0a1.2,1.2 0,0 1,-1.2 -1.2v-3.0a1.2,1.2 0,0 1,1.2 -1.2z M46.0,12.2h4.0a1.2,1.2 0,0 1,1.2 1.2v3.0a1.2,1.2 0,0 1,-1.2 1.2h-4.0a1.2,1.2 0,0 1,-1.2 -1.2v-3.0a1.2,1.2 0,0 1,1.2 -1.2z M58.0,12.2h4.0a1.2,1.2 0,0 1,1.2 1.2v3.0a1.2,1.2 0,0 1,-1.2 1.2h-4.0a1.2,1.2 0,0 1,-1.2 -1.2v-3.0a1.2,1.2 0,0 1,1.2 -1.2z M70.0,12.2h4.0a1.2,1.2 0,0 1,1.2 1.2v3.0a1.2,1.2 0,0 1,-1.2 1.2h-4.0a1.2,1.2 0,0 1,-1.2 -1.2v-3.0a1.2,1.2 0,0 1,1.2 -1.2z M82.0,12.2h4.0a1.2,1.2 0,0 1,1.2 1.2v3.0a1.2,1.2 0,0 1,-1.2 1.2h-4.0a1.2,1.2 0,0 1,-1.2 -1.2v-3.0a1.2,1.2 0,0 1,1.2 -1.2z">
+            <aapt:attr name="android:fillColor">
+                <gradient
+                    android:type="linear"
+                    android:startX="11"
+                    android:startY="8"
+                    android:endX="97"
+                    android:endY="36">
+                    <item android:offset="0.0" android:color="#FF84522B" />
+                    <item android:offset="0.46" android:color="#FF5B351C" />
+                    <item android:offset="1.0" android:color="#FF3A2112" />
+                </gradient>
+            </aapt:attr>
+        </path>
+
+        <!-- Warm amber-gold film-base inner exposure frame peeking above the mount -->
+        <path android:pathData="M18,20.2h72v16h-72z">
+            <aapt:attr name="android:fillColor">
+                <gradient
+                    android:type="linear"
+                    android:startX="18"
+                    android:startY="20.2"
+                    android:endX="90"
+                    android:endY="32">
+                    <item android:offset="0.0" android:color="#FF9E6433" />
+                    <item android:offset="0.55" android:color="#FFCE8A41" />
+                    <item android:offset="1.0" android:color="#FF7F4A21" />
+                </gradient>
+            </aapt:attr>
+        </path>
+
+        <!-- Glossy acetate diagonal catch-light across the protruding film strip -->
+        <path
+            android:fillType="evenOdd"
+            android:pathData="M15.5,8h42L38,36H11V12.5a4.5,4.5 0,0 1,4.5 -4.5z M22.0,12.2h4.0a1.2,1.2 0,0 1,1.2 1.2v3.0a1.2,1.2 0,0 1,-1.2 1.2h-4.0a1.2,1.2 0,0 1,-1.2 -1.2v-3.0a1.2,1.2 0,0 1,1.2 -1.2z M34.0,12.2h4.0a1.2,1.2 0,0 1,1.2 1.2v3.0a1.2,1.2 0,0 1,-1.2 1.2h-4.0a1.2,1.2 0,0 1,-1.2 -1.2v-3.0a1.2,1.2 0,0 1,1.2 -1.2z M46.0,12.2h4.0a1.2,1.2 0,0 1,1.2 1.2v3.0a1.2,1.2 0,0 1,-1.2 1.2h-4.0a1.2,1.2 0,0 1,-1.2 -1.2v-3.0a1.2,1.2 0,0 1,1.2 -1.2z">
+            <aapt:attr name="android:fillColor">
+                <gradient
+                    android:type="linear"
+                    android:startX="14"
+                    android:startY="8"
+                    android:endX="48"
+                    android:endY="30">
+                    <item android:offset="0.0" android:color="#4AFFE7BE" />
+                    <item android:offset="0.65" android:color="#16FFE7BE" />
+                    <item android:offset="1.0" android:color="#00FFE7BE" />
+                </gradient>
+            </aapt:attr>
+        </path>
+
+        <!-- Crisp metallic-amber outer top edge highlight so film strip never vanishes on black OLED backgrounds -->
+        <path
+            android:pathData="M11.6,34V12.5a3.9,3.9 0,0 1,3.9 -3.9h77a3.9,3.9 0,0 1,3.9 3.9V34"
+            android:strokeWidth="1.1"
+            android:strokeColor="#A6EDBC7B" />
+
+        <!-- Subtle contact shadow cast onto film strip where it meets the front mount -->
+        <path android:pathData="M11,21h86v11h-86z">
+            <aapt:attr name="android:fillColor">
+                <gradient
+                    android:type="linear"
+                    android:startX="54"
+                    android:startY="32"
+                    android:endX="54"
+                    android:endY="21">
+                    <item android:offset="0.0" android:color="#BA140A05" />
+                    <item android:offset="1.0" android:color="#00140A05" />
+                </gradient>
+            </aapt:attr>
+        </path>
+    </group>
+
+    <!-- Front Hero Object: Full-Presence Chunky 3D 35mm Archival Slide Mount (borderless floating physical object) -->
+
+    <!-- 3D extruded lower chassis thickness (5.4dp solid molded depth) -->
+    <path android:pathData="M15.5,28.2h77a11.5,11.5 0,0 1,11.5 11.5v53.8a11.5,11.5 0,0 1,-11.5 11.5h-77a11.5,11.5 0,0 1,-11.5 -11.5v-53.8a11.5,11.5 0,0 1,11.5 -11.5z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="4"
+                android:startY="96"
+                android:endX="104"
+                android:endY="105">
+                <item android:offset="0.0" android:color="#FF8C632C" />
+                <item android:offset="0.16" android:color="#FFBA883F" />
+                <item android:offset="0.5" android:color="#FFA87632" />
+                <item android:offset="0.84" android:color="#FF9E6E2E" />
+                <item android:offset="1.0" android:color="#FF6D481C" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Symmetrical underside rim highlight along the bottom curved bevel -->
+    <path
+        android:pathData="M4.9,93.5a10.6,10.6 0,0 0,10.6 10.6h77a10.6,10.6 0,0 0,10.6 -10.6"
+        android:strokeWidth="1.0"
+        android:strokeColor="#3DFFF1CA" />
+
+    <!-- Main front tactile face of the 35mm slide mount -->
+    <group>
+        <clip-path android:pathData="M15.5,22.8h77a11.5,11.5 0,0 1,11.5 11.5v53.8a11.5,11.5 0,0 1,-11.5 11.5h-77a11.5,11.5 0,0 1,-11.5 -11.5v-53.8a11.5,11.5 0,0 1,11.5 -11.5z" />
+
+        <!-- Warm ivory-cream matte archival body -->
+        <path android:pathData="M4,22.8h100v76.8h-100z">
+            <aapt:attr name="android:fillColor">
+                <gradient
+                    android:type="linear"
+                    android:startX="16"
+                    android:startY="22.8"
+                    android:endX="92"
+                    android:endY="99.6">
+                    <item android:offset="0.0" android:color="#FFFFFEFA" />
+                    <item android:offset="0.48" android:color="#FFF5EBD7" />
+                    <item android:offset="1.0" android:color="#FFE1D0B0" />
+                </gradient>
+            </aapt:attr>
+        </path>
+
+        <!-- Kodachrome luminous honey-ochre bottom grip strip -->
+        <path android:pathData="M4,82.8h100v16.8h-100z">
+            <aapt:attr name="android:fillColor">
+                <gradient
+                    android:type="linear"
+                    android:startX="4"
+                    android:startY="82.8"
+                    android:endX="104"
+                    android:endY="99.6">
+                    <item android:offset="0.0" android:color="#FFF5C463" />
+                    <item android:offset="0.52" android:color="#FFE09F39" />
+                    <item android:offset="1.0" android:color="#FFC17C21" />
+                </gradient>
+            </aapt:attr>
+        </path>
+
+        <!-- Crisp bevel seam between ivory body and Kodachrome ochre chin -->
+        <path
+            android:fillColor="#3A7A4E18"
+            android:pathData="M4,82.1h100v0.9h-100z" />
+        <path
+            android:fillColor="#6BFFF8DF"
+            android:pathData="M4,83.0h100v1.1h-100z" />
+
+        <!-- Recessed tactile slide-eject grip slot on the chin -->
+        <path
+            android:fillColor="#60EBD4A0"
+            android:pathData="M34.5,89.4h39a2.5,2.5 0,0 1,2.5 2.5v0.2a2.5,2.5 0,0 1,-2.5 2.5h-39a2.5,2.5 0,0 1,-2.5 -2.5v-0.2a2.5,2.5 0,0 1,2.5 -2.5z" />
+        <path android:pathData="M34.5,88.5h39a2.4,2.4 0,0 1,2.4 2.4v0.2a2.4,2.4 0,0 1,-2.4 2.4h-39a2.4,2.4 0,0 1,-2.4 -2.4v-0.2a2.4,2.4 0,0 1,2.4 -2.4z">
+            <aapt:attr name="android:fillColor">
+                <gradient
+                    android:type="linear"
+                    android:startX="54"
+                    android:startY="88.5"
+                    android:endX="54"
+                    android:endY="93.5">
+                    <item android:offset="0.0" android:color="#FF683E14" />
+                    <item android:offset="1.0" android:color="#FF9B6424" />
+                </gradient>
+            </aapt:attr>
+        </path>
+
+        <!-- Flanking tactile brass index ticks on the chin -->
+        <path
+            android:fillColor="#945D3610"
+            android:pathData="M16.2,89.9h7.6a1.15,1.15 0,0 1,1.15 1.15v0a1.15,1.15 0,0 1,-1.15 1.15h-7.6a1.15,1.15 0,0 1,-1.15 -1.15v0a1.15,1.15 0,0 1,1.15 -1.15z M84.2,89.9h7.6a1.15,1.15 0,0 1,1.15 1.15v0a1.15,1.15 0,0 1,-1.15 1.15h-7.6a1.15,1.15 0,0 1,-1.15 -1.15v0a1.15,1.15 0,0 1,1.15 -1.15z" />
+
+        <!-- Top archival registration vermilion bar & subtle index line -->
+        <path android:pathData="M15.8,27.7h18a1.4,1.4 0,0 1,1.4 1.4v0.2a1.4,1.4 0,0 1,-1.4 1.4h-18a1.4,1.4 0,0 1,-1.4 -1.4v-0.2a1.4,1.4 0,0 1,1.4 -1.4z">
+            <aapt:attr name="android:fillColor">
+                <gradient
+                    android:type="linear"
+                    android:startX="14.4"
+                    android:startY="27.7"
+                    android:endX="35.2"
+                    android:endY="30.7">
+                    <item android:offset="0.0" android:color="#FFD85B47" />
+                    <item android:offset="1.0" android:color="#FFB13F2E" />
+                </gradient>
+            </aapt:attr>
+        </path>
+        <path
+            android:fillColor="#5C7B6953"
+            android:pathData="M39.5,28.4h16.5a0.8,0.8 0,0 1,0.8 0.8v0a0.8,0.8 0,0 1,-0.8 0.8h-16.5a0.8,0.8 0,0 1,-0.8 -0.8v0a0.8,0.8 0,0 1,0.8 -0.8z" />
+
+        <!-- 3D recessed emerald lightbox ready-lamp jewel in top-right bezel -->
+        <path
+            android:fillColor="#54615240"
+            android:pathData="M89.5,25.6a3.7,3.7 0,1 0,0 7.4a3.7,3.7 0,1 0,0 -7.4z" />
+        <path android:pathData="M89.5,26.3a3.0,3.0 0,1 0,0 6.0a3.0,3.0 0,1 0,0 -6.0z">
+            <aapt:attr name="android:fillColor">
+                <gradient
+                    android:type="radial"
+                    android:centerX="88.6"
+                    android:centerY="28.3"
+                    android:gradientRadius="3.5">
+                    <item android:offset="0.0" android:color="#FFF3FFD9" />
+                    <item android:offset="0.48" android:color="#FF6CC96A" />
+                    <item android:offset="1.0" android:color="#FF285F36" />
+                </gradient>
+            </aapt:attr>
+        </path>
+
+        <!-- Crisp top-edge studio catch-light -->
+        <path
+            android:fillColor="#E8FFFFFF"
+            android:pathData="M4,22.8h100v2.2h-100z" />
+    </group>
+
+    <!-- Subtle crisp outer hairline around the front mount face (keeps white-wallpaper contrast sharp) -->
+    <path
+        android:pathData="M15.5,23.3h77a11.0,11.0 0,0 1,11.0 11.0v53.8a11.0,11.0 0,0 1,-11.0 11.0h-77a11.0,11.0 0,0 1,-11.0 -11.0v-53.8a11.0,11.0 0,0 1,11.0 -11.0z"
+        android:strokeWidth="1.0"
+        android:strokeColor="#528A704B" />
+
+    <!-- Deeply Recessed 3D Film Gate Bezel -->
+    <!-- Bright bottom catch-light under sunken lip -->
+    <path
+        android:fillColor="#E8FFFDF6"
+        android:pathData="M18.0,35.7h72.0a5.0,5.0 0,0 1,5.0 5.0v34.2a5.0,5.0 0,0 1,-5.0 5.0h-72.0a5.0,5.0 0,0 1,-5.0 -5.0v-34.2a5.0,5.0 0,0 1,5.0 -5.0z" />
+
+    <!-- Recessed dark gunmetal-espresso optical gate housing -->
+    <path android:pathData="M18.0,34.4h72.0a5.0,5.0 0,0 1,5.0 5.0v34.2a5.0,5.0 0,0 1,-5.0 5.0h-72.0a5.0,5.0 0,0 1,-5.0 -5.0v-34.2a5.0,5.0 0,0 1,5.0 -5.0z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="13.0"
+                android:startY="34.4"
+                android:endX="95.0"
+                android:endY="78.6">
+                <item android:offset="0.0" android:color="#FF1E1712" />
+                <item android:offset="0.5" android:color="#FF31261E" />
+                <item android:offset="1.0" android:color="#FF18120E" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Illuminated Golden-Hour Backlit Landscape Transparency ("拾光") -->
+    <group>
+        <clip-path android:pathData="M20.1,38.6h67.8a2.6,2.6 0,0 1,2.6 2.6v30.6a2.6,2.6 0,0 1,-2.6 2.6h-67.8a2.6,2.6 0,0 1,-2.6 -2.6v-30.6a2.6,2.6 0,0 1,2.6 -2.6z" />
+
+        <!-- Radiant golden-hour backlit sky gradient -->
+        <path android:pathData="M17.5,38.6h73.0v35.8h-73.0z">
+            <aapt:attr name="android:fillColor">
+                <gradient
+                    android:type="linear"
+                    android:startX="54"
+                    android:startY="38.6"
+                    android:endX="54"
+                    android:endY="66">
+                    <item android:offset="0.0" android:color="#FF50807A" />
+                    <item android:offset="0.44" android:color="#FF9BB8A4" />
+                    <item android:offset="0.80" android:color="#FFEEDDB5" />
+                    <item android:offset="1.0" android:color="#FFFDE6AC" />
+                </gradient>
+            </aapt:attr>
+        </path>
+
+        <!-- Warm backlit solar bloom -->
+        <path android:pathData="M45,32h46v38h-46z">
+            <aapt:attr name="android:fillColor">
+                <gradient
+                    android:type="radial"
+                    android:centerX="69.5"
+                    android:centerY="49.4"
+                    android:gradientRadius="21.0">
+                    <item android:offset="0.0" android:color="#E0FFFBE0" />
+                    <item android:offset="0.44" android:color="#82F8D680" />
+                    <item android:offset="1.0" android:color="#00F8D680" />
+                </gradient>
+            </aapt:attr>
+        </path>
+
+        <!-- Glowing sun orb -->
+        <path android:pathData="M69.5,43.1a6.3,6.3 0,1 0,0 12.6a6.3,6.3 0,1 0,0 -12.6z">
+            <aapt:attr name="android:fillColor">
+                <gradient
+                    android:type="radial"
+                    android:centerX="68.3"
+                    android:centerY="48.0"
+                    android:gradientRadius="7.1">
+                    <item android:offset="0.0" android:color="#FFFFFEF7" />
+                    <item android:offset="0.68" android:color="#FFFCE5A6" />
+                    <item android:offset="1.0" android:color="#FFF0BC62" />
+                </gradient>
+            </aapt:attr>
+        </path>
+
+        <!-- Distant misty ridge -->
+        <path android:pathData="M17.5,62.6L34.4,53.6L52.6,60.8L74.5,51.8L90.5,60.0V74.4H17.5Z">
+            <aapt:attr name="android:fillColor">
+                <gradient
+                    android:type="linear"
+                    android:startX="54"
+                    android:startY="51.8"
+                    android:endX="54"
+                    android:endY="69">
+                    <item android:offset="0.0" android:color="#FF6D8E85" />
+                    <item android:offset="1.0" android:color="#FF496960" />
+                </gradient>
+            </aapt:attr>
+        </path>
+
+        <!-- Mid evergreen mountain peak (left hero peak + right shoulder) -->
+        <path android:pathData="M17.5,65.2L41.8,48.4L64.2,65.0L78.4,57.2L90.5,64.0V74.4H17.5Z">
+            <aapt:attr name="android:fillColor">
+                <gradient
+                    android:type="linear"
+                    android:startX="41.8"
+                    android:startY="48.4"
+                    android:endX="54"
+                    android:endY="74.4">
+                    <item android:offset="0.0" android:color="#FF43685C" />
+                    <item android:offset="1.0" android:color="#FF234036" />
+                </gradient>
+            </aapt:attr>
+        </path>
+        <!-- Warm sunlit golden slope catching the setting sun -->
+        <path
+            android:fillColor="#61EFE1AA"
+            android:pathData="M41.8,48.4L64.2,65.0L53.8,63.9L41.8,52.2Z" />
+
+        <!-- Foreground deep alpine foothills -->
+        <path android:pathData="M17.5,68.4C28.0,65.2 37.2,65.6 48.2,68.8C59.4,72.0 74.0,66.8 90.5,65.4V74.4H17.5Z">
+            <aapt:attr name="android:fillColor">
+                <gradient
+                    android:type="linear"
+                    android:startX="54"
+                    android:startY="65.4"
+                    android:endX="54"
+                    android:endY="74.4">
+                    <item android:offset="0.0" android:color="#FF213C33" />
+                    <item android:offset="1.0" android:color="#FF12231D" />
+                </gradient>
+            </aapt:attr>
+        </path>
+
+        <!-- Winding golden-lit river path echoing Shiguang's Slow Moments motif -->
+        <path android:pathData="M58.4,64.6C51.6,66.8 57.2,69.1 50.4,71.2C45.4,72.7 40.2,73.3 35.0,74.4H49.8C55.2,72.7 60.6,71.0 62.2,68.6C63.3,66.9 61.1,65.6 60.0,64.6Z">
+            <aapt:attr name="android:fillColor">
+                <gradient
+                    android:type="linear"
+                    android:startX="59"
+                    android:startY="64.6"
+                    android:endX="42"
+                    android:endY="74.4">
+                    <item android:offset="0.0" android:color="#FFFCE9B8" />
+                    <item android:offset="0.58" android:color="#FFD9C291" />
+                    <item android:offset="1.0" android:color="#FF8DA392" />
+                </gradient>
+            </aapt:attr>
+        </path>
+
+        <!-- Deep recessed inner shadow cast by top bezel lip onto the glass -->
+        <path android:pathData="M17.5,38.6h73.0v4.8h-73.0z">
+            <aapt:attr name="android:fillColor">
+                <gradient
+                    android:type="linear"
+                    android:startX="54"
+                    android:startY="38.6"
+                    android:endX="54"
+                    android:endY="43.4">
+                    <item android:offset="0.0" android:color="#700B0704" />
+                    <item android:offset="1.0" android:color="#000B0704" />
+                </gradient>
+            </aapt:attr>
+        </path>
+
+        <!-- Crisp diagonal optical glass reflection across upper-left lens -->
+        <path android:pathData="M17.5,38.6H60.8L32.2,74.4H17.5Z">
+            <aapt:attr name="android:fillColor">
+                <gradient
+                    android:type="linear"
+                    android:startX="17.5"
+                    android:startY="38.6"
+                    android:endX="51.5"
+                    android:endY="62.5">
+                    <item android:offset="0.0" android:color="#54FFFFFF" />
+                    <item android:offset="0.55" android:color="#19FFFFFF" />
+                    <item android:offset="1.0" android:color="#00FFFFFF" />
+                </gradient>
+            </aapt:attr>
+        </path>
+    </group>
+
+    <!-- Warm inner glass bevel hairline -->
+    <path
+        android:pathData="M20.1,38.6h67.8a2.6,2.6 0,0 1,2.6 2.6v30.6a2.6,2.6 0,0 1,-2.6 2.6h-67.8a2.6,2.6 0,0 1,-2.6 -2.6v-30.6a2.6,2.6 0,0 1,2.6 -2.6z"
+        android:strokeWidth="0.75"
+        android:strokeColor="#50FFF5DA" />
+</vector>

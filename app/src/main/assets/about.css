@@ -1,0 +1,30 @@
+/* A colophon in each room's own materials; reuse the cover's outlined brush lettering. */
+.settings-page .setting-segment{overflow-x:auto;overflow-y:hidden;scrollbar-width:none;overscroll-behavior-x:contain;max-width:100%;padding-bottom:2px;gap:3px;touch-action:pan-x pan-y}
+.settings-page .setting-segment::-webkit-scrollbar{display:none}
+.settings-page .setting-segment button{flex:1 0 auto;min-width:44px;padding:11px 4px}
+.archive-page .setting-segment button[data-value=about]{--tone-paper:#d2d0b9;--tone-light:#e7e4d2;--tone-edge:#a2a184;--tone-ink:#5c634b}
+:root:not([data-theme=light]) .archive-page .setting-segment button[data-value=about]{--tone-paper:#34382c;--tone-light:#424737;--tone-edge:#787f62;--tone-ink:#d3d9be}
+.about-card{margin:16px 0 24px;border:1px solid var(--line);border-radius:5px;background:var(--paper);box-shadow:inset 0 1px #ffffff80,0 3px 5px #352d1d24;overflow:hidden;color:var(--ink)}
+.about-identity{position:relative;padding:24px 20px 26px;text-align:center;color:#e8cc94;background:repeating-linear-gradient(24deg,#ffffff04 0 1px,#0000000a 1px 3px),radial-gradient(ellipse at top,#44483e,#242923);border-bottom:1px solid #171c16;box-shadow:inset 0 1px #ffffff1a,inset 0 -2px #0005}
+.about-identity:before{content:'';position:absolute;inset:9px;border:1px dashed #d8bd803e;border-radius:3px;pointer-events:none}
+.about-edition{font-size:9px;letter-spacing:2.4px;opacity:.8}
+.about-name{width:min(190px,85%);margin:18px auto 2px;line-height:0;filter:drop-shadow(0 1px 0 #000a)}
+.about-name svg{display:block;width:100%;height:auto}
+.about-record{margin:0;padding:6px 20px 12px}
+.about-record>div{display:flex;flex-direction:column;gap:6px;align-items:center;text-align:center;padding:18px 0;border-bottom:1px solid var(--line);line-height:1.8}
+.about-record>div:last-child{border-bottom:0}
+.about-record dt{flex:0 0 auto;color:var(--muted);font-size:11px;letter-spacing:1px}
+.about-record dd{width:100%;min-width:0;margin:0;text-align:center;font-size:14px;overflow-wrap:anywhere}
+.about-version{font-variant-numeric:tabular-nums;letter-spacing:1px}
+.about-creators span{display:block}.about-creators span+span{margin-top:6px}
+:root:not([data-theme=light]) .about-card{box-shadow:inset 0 1px #ffffff0a,0 3px 5px #0004}
+:root[data-design=museum] .about-card{border-radius:0;background:var(--a-paper);border-color:var(--a-rule);box-shadow:3px 3px 0 var(--a-card)}
+:root[data-design=museum] .about-identity{color:var(--a-ink);background:repeating-linear-gradient(0deg,transparent 0 3px,#84745608 3px 4px),var(--a-paper);border-bottom:3px double var(--a-rule);box-shadow:none}
+:root[data-design=museum] .about-identity:before{border:1px solid var(--a-rule);border-radius:0}
+:root[data-design=museum] .about-name{filter:none}
+:root[data-design=viewer] .about-card{background:var(--v-paper);border-color:var(--v-rule);border-radius:8px;box-shadow:inset 0 1px #fff4,0 3px 4px #0002}
+:root[data-design=viewer] .about-identity{background:linear-gradient(125deg,#ffffff28,transparent 45%,#00000010),var(--v-key);color:var(--v-ink);border-color:var(--v-rule);box-shadow:inset 0 1px #fff5,inset 0 -1px #0002}
+:root[data-design=viewer] .about-identity:before{border:1px solid var(--v-rule);border-radius:5px;box-shadow:inset 0 1px #fff2}
+:root[data-design=viewer] .about-name{filter:drop-shadow(0 1px 0 #ffffff28)}
+:root[data-theme=black] .about-card,:root[data-theme=black] .about-identity{background:#000;box-shadow:none}
+@media(max-width:370px){.settings-page .setting-segment button{font-size:11px;padding:11px 4px}.about-record{padding-left:14px;padding-right:14px}}

@@ -1,0 +1,15 @@
+#photoToolsDialog{max-width:440px;max-height:88dvh;overflow:auto;color:var(--ink)}
+#photoToolsDialog .photo-tools-name{overflow-wrap:anywhere;font-size:11px;margin-bottom:18px}
+.photo-tool-options{display:grid;gap:9px}
+.photo-tool-options>button{display:flex;align-items:center;gap:12px;width:100%;min-height:52px;padding:12px;border:1px solid var(--line);border-radius:5px;background:linear-gradient(#ffffff25,#00000008),var(--panel);box-shadow:inset 0 1px #ffffff60,0 2px 3px #0002;text-align:left}
+.photo-tool-options>button>svg{width:23px;height:23px;color:var(--mint)}
+.photo-tool-options>button>svg:last-child{width:17px;margin-left:auto}
+.photo-tool-options strong,.photo-tool-options small{display:block}.photo-tool-options strong{font-size:15px;font-weight:500}.photo-tool-options small{margin-top:5px;font-size:11px;color:var(--muted)}
+.photo-detail-header{display:flex;align-items:center;justify-content:space-between;gap:12px;border-bottom:1px solid var(--line);padding-bottom:10px}.photo-detail-header h2{margin:0}
+.photo-detail-header button{border:1px solid var(--line);background:var(--panel);border-radius:4px;width:34px;height:34px;display:grid;place-items:center}.photo-detail-header svg{width:18px;height:18px}
+.photo-detail-section{padding:17px 0 8px;border-bottom:1px solid var(--line)}.photo-detail-section h3{font-size:14px;font-weight:600;margin:0 0 12px;color:var(--ink)}
+.photo-detail-section dl{display:grid;grid-template-columns:minmax(72px,.7fr) minmax(0,1.6fr);gap:10px 14px;font-size:12px;line-height:1.6;margin:0 0 12px;user-select:text}.photo-detail-section dt{color:var(--muted)}.photo-detail-section dd{margin:0;overflow-wrap:anywhere;white-space:pre-wrap;color:var(--ink)}
+.photo-place-card{border:1px solid var(--line);padding:12px;border-radius:4px;background:var(--panel)}.photo-place-card>strong{font-size:12px}.photo-map-actions,.sound-auditions{display:flex;gap:8px}.photo-map-actions>button,.sound-auditions>button{flex:1;min-width:0;font-size:12px}
+.sound-volume{display:grid;grid-template-columns:1fr auto;gap:12px;font-size:12px;margin-top:18px;color:var(--muted)}.sound-volume input{grid-column:1/-1;width:100%;margin:0;accent-color:var(--mint)}.sound-help{font-size:11px!important}
+:root[data-design=museum] .photo-tool-options>button,:root[data-design=museum] .photo-place-card{border-radius:1px;border-left:3px solid var(--a-tab);background:var(--a-card);box-shadow:2px 2px 0 var(--a-rule)}
+:root[data-design=viewer] .photo-tool-options>button{border-color:var(--v-rule);background:linear-gradient(#ffffff22,transparent),var(--v-key);color:var(--v-ink);border-radius:6px;box-shadow:inset 0 1px #fff6,0 2px 2px #0003}

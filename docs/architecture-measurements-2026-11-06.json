@@ -1,0 +1,1201 @@
+{
+  "date": "2026-11-06",
+  "browser": "149.0.7827.55",
+  "host": "Windows-11-10.0.26340-SP0",
+  "viewport": [
+    390,
+    844
+  ],
+  "samplesPerMetric": 9,
+  "results": [
+    {
+      "photos": 1000,
+      "albums": 300,
+      "cpuThrottle": 1,
+      "payloadBytes": 430819,
+      "page500Bytes": 196428,
+      "parseFullJSON": {
+        "medianMs": 0.5,
+        "maxMs": 1,
+        "samplesMs": [
+          0.6,
+          1,
+          0.5,
+          0.5,
+          0.8,
+          0.9,
+          0.5,
+          0.4,
+          0.5
+        ]
+      },
+      "parse500JSON": {
+        "medianMs": 0.4,
+        "maxMs": 0.5,
+        "samplesMs": [
+          0.4,
+          0.4,
+          0.5,
+          0.5,
+          0.2,
+          0.2,
+          0.2,
+          0.5,
+          0.5
+        ]
+      },
+      "setLibrary": {
+        "medianMs": 0.1,
+        "maxMs": 0.2,
+        "samplesMs": [
+          0.2,
+          0.1,
+          0.1,
+          0.1,
+          0.2,
+          0,
+          0.2,
+          0.1,
+          0
+        ]
+      },
+      "groupsMonth": {
+        "medianMs": 0.3,
+        "maxMs": 0.4,
+        "samplesMs": [
+          0.3,
+          0.4,
+          0.2,
+          0.3,
+          0,
+          0.3,
+          0,
+          0.3,
+          0.1
+        ]
+      },
+      "random50": {
+        "medianMs": 0.1,
+        "maxMs": 0.2,
+        "samplesMs": [
+          0.1,
+          0.1,
+          0.2,
+          0.1,
+          0.1,
+          0.1,
+          0.2,
+          0.1,
+          0.2
+        ]
+      },
+      "albumCovers": {
+        "medianMs": 0.1,
+        "maxMs": 0.3,
+        "samplesMs": [
+          0.2,
+          0.1,
+          0.3,
+          0,
+          0.1,
+          0,
+          0.2,
+          0.1,
+          0.2
+        ]
+      },
+      "homeRenderLayout": {
+        "medianMs": 13.7,
+        "maxMs": 19.3,
+        "samplesMs": [
+          13,
+          19.3,
+          18.6,
+          12.8,
+          13.3,
+          12.8,
+          16.3,
+          14.7,
+          13.7
+        ]
+      },
+      "homeDomElements": 860,
+      "settingsRenderLayout": {
+        "medianMs": 43.1,
+        "maxMs": 56.2,
+        "samplesMs": [
+          39.9,
+          45.5,
+          56.2,
+          44.7,
+          43.1,
+          51.8,
+          42.4,
+          40.9,
+          39.6
+        ]
+      },
+      "settingsDomElements": 3668,
+      "cleanRenderLayout": {
+        "medianMs": 2.8,
+        "maxMs": 4.2,
+        "samplesMs": [
+          4.2,
+          2.8,
+          2.2,
+          3.2,
+          2.2,
+          3.9,
+          2.4,
+          3.4,
+          2.7
+        ]
+      },
+      "cleanDomElements": 190,
+      "stateSerialization": [
+        {
+          "decisions": 50,
+          "bytes": 55041,
+          "medianMs": 0.1,
+          "maxMs": 0.1,
+          "samplesMs": [
+            0,
+            0.1,
+            0,
+            0.1,
+            0.1,
+            0,
+            0.1,
+            0,
+            0.1
+          ]
+        },
+        {
+          "decisions": 500,
+          "bytes": 292206,
+          "medianMs": 0.8,
+          "maxMs": 1.3,
+          "samplesMs": [
+            0.7,
+            0.7,
+            1.1,
+            1.3,
+            1.1,
+            0.8,
+            0.6,
+            0.8,
+            0.7
+          ]
+        },
+        {
+          "decisions": 1000,
+          "bytes": 555831,
+          "medianMs": 2.1,
+          "maxMs": 2.6,
+          "samplesMs": [
+            2.1,
+            2.6,
+            2.5,
+            2.2,
+            1.9,
+            1.5,
+            1.7,
+            2.1,
+            1.8
+          ]
+        }
+      ]
+    },
+    {
+      "photos": 10000,
+      "albums": 300,
+      "cpuThrottle": 1,
+      "payloadBytes": 3990621,
+      "page500Bytes": 196428,
+      "parseFullJSON": {
+        "medianMs": 5.3,
+        "maxMs": 6.4,
+        "samplesMs": [
+          5.8,
+          5.1,
+          5.2,
+          5.3,
+          6.4,
+          4.4,
+          6.2,
+          6.2,
+          4.6
+        ]
+      },
+      "parse500JSON": {
+        "medianMs": 0.2,
+        "maxMs": 0.3,
+        "samplesMs": [
+          0.2,
+          0.2,
+          0.3,
+          0.3,
+          0.2,
+          0.2,
+          0.2,
+          0.3,
+          0.2
+        ]
+      },
+      "setLibrary": {
+        "medianMs": 0.6,
+        "maxMs": 1.3,
+        "samplesMs": [
+          0.9,
+          0.6,
+          0.5,
+          1,
+          1.2,
+          1.3,
+          0.6,
+          0.5,
+          0.6
+        ]
+      },
+      "groupsMonth": {
+        "medianMs": 2.8,
+        "maxMs": 3.8,
+        "samplesMs": [
+          2.2,
+          2.8,
+          2.9,
+          2.6,
+          3.8,
+          2.1,
+          2.9,
+          3.1,
+          2.6
+        ]
+      },
+      "random50": {
+        "medianMs": 0.7,
+        "maxMs": 1.6,
+        "samplesMs": [
+          0.9,
+          0.6,
+          0.7,
+          1.1,
+          1.6,
+          1.3,
+          0.7,
+          0.6,
+          0.7
+        ]
+      },
+      "albumCovers": {
+        "medianMs": 0.4,
+        "maxMs": 0.5,
+        "samplesMs": [
+          0.5,
+          0.4,
+          0.5,
+          0.5,
+          0.4,
+          0.4,
+          0.3,
+          0.5,
+          0.4
+        ]
+      },
+      "homeRenderLayout": {
+        "medianMs": 15.9,
+        "maxMs": 21.4,
+        "samplesMs": [
+          16.2,
+          15.6,
+          15.1,
+          15.9,
+          15.6,
+          14.9,
+          16.5,
+          21.4,
+          17.3
+        ]
+      },
+      "homeDomElements": 999,
+      "settingsRenderLayout": {
+        "medianMs": 53.4,
+        "maxMs": 79.6,
+        "samplesMs": [
+          48.5,
+          70.8,
+          53.7,
+          45.5,
+          42.6,
+          53.3,
+          53.4,
+          62.5,
+          79.6
+        ]
+      },
+      "settingsDomElements": 3668,
+      "cleanRenderLayout": {
+        "medianMs": 4.8,
+        "maxMs": 6.1,
+        "samplesMs": [
+          5.7,
+          6,
+          6.1,
+          4,
+          3.7,
+          4,
+          5.2,
+          4.8,
+          3.7
+        ]
+      },
+      "cleanDomElements": 190,
+      "stateSerialization": [
+        {
+          "decisions": 50,
+          "bytes": 325042,
+          "medianMs": 0.8,
+          "maxMs": 1.4,
+          "samplesMs": [
+            1.4,
+            1.1,
+            1.2,
+            1.4,
+            0.6,
+            0.8,
+            0.6,
+            0.6,
+            0.7
+          ]
+        },
+        {
+          "decisions": 500,
+          "bytes": 562207,
+          "medianMs": 2.5,
+          "maxMs": 3.3,
+          "samplesMs": [
+            3.2,
+            2.9,
+            2.5,
+            2.6,
+            1.7,
+            3.3,
+            1.3,
+            1.8,
+            2.1
+          ]
+        },
+        {
+          "decisions": 5000,
+          "bytes": 2956112,
+          "medianMs": 11,
+          "maxMs": 12.3,
+          "samplesMs": [
+            11.5,
+            10.5,
+            11,
+            11.6,
+            10.5,
+            10,
+            10.3,
+            11.5,
+            12.3
+          ]
+        }
+      ]
+    },
+    {
+      "photos": 50000,
+      "albums": 300,
+      "cpuThrottle": 1,
+      "payloadBytes": 19892101,
+      "page500Bytes": 196428,
+      "parseFullJSON": {
+        "medianMs": 31.9,
+        "maxMs": 37.3,
+        "samplesMs": [
+          26.5,
+          33.4,
+          32.3,
+          37.3,
+          29.9,
+          26.4,
+          27.5,
+          31.9,
+          33.2
+        ]
+      },
+      "parse500JSON": {
+        "medianMs": 0.3,
+        "maxMs": 0.4,
+        "samplesMs": [
+          0.3,
+          0.4,
+          0.4,
+          0.3,
+          0.3,
+          0.1,
+          0.3,
+          0.3,
+          0.3
+        ]
+      },
+      "setLibrary": {
+        "medianMs": 3.8,
+        "maxMs": 5.2,
+        "samplesMs": [
+          3.8,
+          3.8,
+          5.2,
+          3.7,
+          3.3,
+          3.9,
+          3.7,
+          3.7,
+          4.1
+        ]
+      },
+      "groupsMonth": {
+        "medianMs": 10,
+        "maxMs": 11.4,
+        "samplesMs": [
+          9.2,
+          11.4,
+          10.5,
+          9.1,
+          9.6,
+          9.9,
+          10,
+          10.6,
+          10.3
+        ]
+      },
+      "random50": {
+        "medianMs": 3.7,
+        "maxMs": 4.8,
+        "samplesMs": [
+          3.7,
+          3.9,
+          3.7,
+          4.2,
+          3.6,
+          4.1,
+          3.7,
+          3.6,
+          4.8
+        ]
+      },
+      "albumCovers": {
+        "medianMs": 1.5,
+        "maxMs": 1.7,
+        "samplesMs": [
+          1.6,
+          1.7,
+          1.2,
+          1.6,
+          1.4,
+          1.3,
+          1.5,
+          1.3,
+          1.6
+        ]
+      },
+      "homeRenderLayout": {
+        "medianMs": 25.7,
+        "maxMs": 36.5,
+        "samplesMs": [
+          25.9,
+          24.9,
+          25.7,
+          24.2,
+          24.8,
+          27.2,
+          36.5,
+          28.4,
+          25.2
+        ]
+      },
+      "homeDomElements": 999,
+      "settingsRenderLayout": {
+        "medianMs": 42.5,
+        "maxMs": 50.7,
+        "samplesMs": [
+          43,
+          44.2,
+          42.5,
+          40.7,
+          39.6,
+          39.5,
+          42.2,
+          50.7,
+          44.4
+        ]
+      },
+      "settingsDomElements": 3668,
+      "cleanRenderLayout": {
+        "medianMs": 3,
+        "maxMs": 3.4,
+        "samplesMs": [
+          2.8,
+          3,
+          3.2,
+          3.2,
+          2.9,
+          3.1,
+          2.4,
+          2.6,
+          3.4
+        ]
+      },
+      "cleanDomElements": 190,
+      "stateSerialization": [
+        {
+          "decisions": 50,
+          "bytes": 1565042,
+          "medianMs": 4,
+          "maxMs": 5,
+          "samplesMs": [
+            5,
+            4,
+            4.1,
+            3.6,
+            3.8,
+            3.6,
+            4.8,
+            4.2,
+            2.9
+          ]
+        },
+        {
+          "decisions": 500,
+          "bytes": 1802207,
+          "medianMs": 4.2,
+          "maxMs": 6.9,
+          "samplesMs": [
+            4.1,
+            4.4,
+            4.9,
+            4.1,
+            6.9,
+            4.1,
+            4.2,
+            4.1,
+            4.5
+          ]
+        },
+        {
+          "decisions": 5000,
+          "bytes": 4196112,
+          "medianMs": 11.6,
+          "maxMs": 13.7,
+          "samplesMs": [
+            11.3,
+            11.6,
+            13.7,
+            10.5,
+            11.7,
+            11.8,
+            12.8,
+            10.7,
+            11.5
+          ]
+        }
+      ]
+    },
+    {
+      "photos": 1000,
+      "albums": 300,
+      "cpuThrottle": 4,
+      "payloadBytes": 430819,
+      "page500Bytes": 196428,
+      "parseFullJSON": {
+        "medianMs": 4.3,
+        "maxMs": 6.6,
+        "samplesMs": [
+          3.8,
+          5.7,
+          3.3,
+          4.3,
+          4.3,
+          6.6,
+          4.1,
+          5,
+          5.1
+        ]
+      },
+      "parse500JSON": {
+        "medianMs": 1.6,
+        "maxMs": 2.2,
+        "samplesMs": [
+          2.2,
+          1.6,
+          1.8,
+          1.9,
+          1,
+          1.6,
+          1.2,
+          1.4,
+          1.5
+        ]
+      },
+      "setLibrary": {
+        "medianMs": 0.4,
+        "maxMs": 0.6,
+        "samplesMs": [
+          0.4,
+          0.6,
+          0.4,
+          0.6,
+          0.4,
+          0.5,
+          0.3,
+          0.2,
+          0.6
+        ]
+      },
+      "groupsMonth": {
+        "medianMs": 1.4,
+        "maxMs": 3.3,
+        "samplesMs": [
+          3.3,
+          2.6,
+          1.4,
+          2.1,
+          1.1,
+          1.5,
+          0.8,
+          0.7,
+          0.7
+        ]
+      },
+      "random50": {
+        "medianMs": 0.6,
+        "maxMs": 0.9,
+        "samplesMs": [
+          0.6,
+          0.9,
+          0.6,
+          0.6,
+          0.2,
+          0.2,
+          0.6,
+          0.2,
+          0.3
+        ]
+      },
+      "albumCovers": {
+        "medianMs": 0.2,
+        "maxMs": 0.6,
+        "samplesMs": [
+          0.6,
+          0.2,
+          0.2,
+          0.4,
+          0.2,
+          0.3,
+          0.3,
+          0.2,
+          0.2
+        ]
+      },
+      "homeRenderLayout": {
+        "medianMs": 130.2,
+        "maxMs": 182,
+        "samplesMs": [
+          170.5,
+          169.1,
+          182,
+          160,
+          103.5,
+          130.2,
+          129.5,
+          121.5,
+          114.4
+        ]
+      },
+      "homeDomElements": 860,
+      "settingsRenderLayout": {
+        "medianMs": 394.7,
+        "maxMs": 528.4,
+        "samplesMs": [
+          507.6,
+          394.7,
+          528.4,
+          461.2,
+          311.9,
+          369.6,
+          383.3,
+          368.4,
+          441.7
+        ]
+      },
+      "settingsDomElements": 3668,
+      "cleanRenderLayout": {
+        "medianMs": 35.9,
+        "maxMs": 39.1,
+        "samplesMs": [
+          33.7,
+          34.4,
+          38,
+          37.1,
+          39.1,
+          39,
+          35.9,
+          29.5,
+          35.2
+        ]
+      },
+      "cleanDomElements": 190,
+      "stateSerialization": [
+        {
+          "decisions": 50,
+          "bytes": 55041,
+          "medianMs": 0.3,
+          "maxMs": 1.7,
+          "samplesMs": [
+            0.5,
+            0.5,
+            0.3,
+            0.3,
+            0.2,
+            0.3,
+            1.7,
+            0.8,
+            0.2
+          ]
+        },
+        {
+          "decisions": 500,
+          "bytes": 292206,
+          "medianMs": 5.6,
+          "maxMs": 8.1,
+          "samplesMs": [
+            6.5,
+            5.6,
+            4.2,
+            8.1,
+            5.7,
+            3.8,
+            4.5,
+            6.8,
+            4.5
+          ]
+        },
+        {
+          "decisions": 1000,
+          "bytes": 555831,
+          "medianMs": 10.1,
+          "maxMs": 13.4,
+          "samplesMs": [
+            12.6,
+            13.4,
+            9.4,
+            10.1,
+            11.5,
+            7.3,
+            6.9,
+            12.1,
+            10
+          ]
+        }
+      ]
+    },
+    {
+      "photos": 10000,
+      "albums": 300,
+      "cpuThrottle": 4,
+      "payloadBytes": 3990621,
+      "page500Bytes": 196428,
+      "parseFullJSON": {
+        "medianMs": 36.8,
+        "maxMs": 50.2,
+        "samplesMs": [
+          49.3,
+          42.5,
+          31,
+          35.2,
+          35.3,
+          50.2,
+          38.7,
+          36.8,
+          25.2
+        ]
+      },
+      "parse500JSON": {
+        "medianMs": 1.4,
+        "maxMs": 1.8,
+        "samplesMs": [
+          1.6,
+          1.3,
+          0.8,
+          0.8,
+          1.4,
+          1.8,
+          1.1,
+          1.5,
+          1.8
+        ]
+      },
+      "setLibrary": {
+        "medianMs": 5,
+        "maxMs": 6.1,
+        "samplesMs": [
+          5.5,
+          5.7,
+          5,
+          4.1,
+          6.1,
+          5.2,
+          4.1,
+          2.7,
+          5
+        ]
+      },
+      "groupsMonth": {
+        "medianMs": 13.2,
+        "maxMs": 23.3,
+        "samplesMs": [
+          12.7,
+          11.2,
+          10.1,
+          9.6,
+          13.2,
+          16.7,
+          23.3,
+          19.1,
+          17.9
+        ]
+      },
+      "random50": {
+        "medianMs": 4.8,
+        "maxMs": 6.7,
+        "samplesMs": [
+          6.6,
+          4.4,
+          3.3,
+          5.6,
+          6.7,
+          4.8,
+          4.2,
+          5.6,
+          3.9
+        ]
+      },
+      "albumCovers": {
+        "medianMs": 1.4,
+        "maxMs": 2,
+        "samplesMs": [
+          1.2,
+          1.2,
+          1.4,
+          1.8,
+          1.3,
+          2,
+          2,
+          1.5,
+          1.4
+        ]
+      },
+      "homeRenderLayout": {
+        "medianMs": 143.7,
+        "maxMs": 193.1,
+        "samplesMs": [
+          176.7,
+          185.9,
+          193.1,
+          182.1,
+          143.7,
+          114.9,
+          96.5,
+          132.5,
+          142.2
+        ]
+      },
+      "homeDomElements": 999,
+      "settingsRenderLayout": {
+        "medianMs": 518.2,
+        "maxMs": 644.7,
+        "samplesMs": [
+          549,
+          539.5,
+          404.1,
+          538.4,
+          644.7,
+          518.2,
+          346.7,
+          438.4,
+          249.4
+        ]
+      },
+      "settingsDomElements": 3668,
+      "cleanRenderLayout": {
+        "medianMs": 16.9,
+        "maxMs": 20.7,
+        "samplesMs": [
+          20.7,
+          18.4,
+          20.4,
+          16.9,
+          14.7,
+          16.5,
+          15.9,
+          18.9,
+          12.9
+        ]
+      },
+      "cleanDomElements": 190,
+      "stateSerialization": [
+        {
+          "decisions": 50,
+          "bytes": 325042,
+          "medianMs": 4.2,
+          "maxMs": 7.3,
+          "samplesMs": [
+            2.8,
+            4.5,
+            4.2,
+            2.9,
+            7.3,
+            2.9,
+            4.2,
+            4.3,
+            3
+          ]
+        },
+        {
+          "decisions": 500,
+          "bytes": 562207,
+          "medianMs": 8.3,
+          "maxMs": 12.5,
+          "samplesMs": [
+            8,
+            7,
+            7.4,
+            8.3,
+            10,
+            12.1,
+            9.7,
+            12.5,
+            7.9
+          ]
+        },
+        {
+          "decisions": 5000,
+          "bytes": 2956112,
+          "medianMs": 32.6,
+          "maxMs": 65.3,
+          "samplesMs": [
+            65.3,
+            33.9,
+            32.5,
+            39,
+            32.6,
+            32.4,
+            40.3,
+            30.3,
+            30.9
+          ]
+        }
+      ]
+    },
+    {
+      "photos": 50000,
+      "albums": 300,
+      "cpuThrottle": 4,
+      "payloadBytes": 19892101,
+      "page500Bytes": 196428,
+      "parseFullJSON": {
+        "medianMs": 160.8,
+        "maxMs": 183.5,
+        "samplesMs": [
+          164.6,
+          130.4,
+          151,
+          154,
+          168.6,
+          161.4,
+          152,
+          160.8,
+          183.5
+        ]
+      },
+      "parse500JSON": {
+        "medianMs": 1.4,
+        "maxMs": 1.8,
+        "samplesMs": [
+          1.8,
+          1.2,
+          1.5,
+          1,
+          1.6,
+          1.2,
+          1.5,
+          1.2,
+          1.4
+        ]
+      },
+      "setLibrary": {
+        "medianMs": 25.5,
+        "maxMs": 32.4,
+        "samplesMs": [
+          22.8,
+          32.4,
+          29.7,
+          23.8,
+          25.5,
+          27.9,
+          19.4,
+          27,
+          21.9
+        ]
+      },
+      "groupsMonth": {
+        "medianMs": 64.7,
+        "maxMs": 76.1,
+        "samplesMs": [
+          57.3,
+          72,
+          67.9,
+          55.1,
+          76.1,
+          58.6,
+          64.7,
+          53.7,
+          73
+        ]
+      },
+      "random50": {
+        "medianMs": 22.8,
+        "maxMs": 45.9,
+        "samplesMs": [
+          21.1,
+          21.4,
+          22.2,
+          30.9,
+          32,
+          22.8,
+          38.2,
+          22.2,
+          45.9
+        ]
+      },
+      "albumCovers": {
+        "medianMs": 9.3,
+        "maxMs": 12.5,
+        "samplesMs": [
+          12.5,
+          8.5,
+          12.3,
+          9.3,
+          9.8,
+          10.6,
+          7.1,
+          6.9,
+          7.6
+        ]
+      },
+      "homeRenderLayout": {
+        "medianMs": 241,
+        "maxMs": 283.8,
+        "samplesMs": [
+          283.8,
+          247.6,
+          215.7,
+          187.7,
+          232.8,
+          241,
+          245.6,
+          163.8,
+          245.7
+        ]
+      },
+      "homeDomElements": 999,
+      "settingsRenderLayout": {
+        "medianMs": 408.8,
+        "maxMs": 642.1,
+        "samplesMs": [
+          547.2,
+          642.1,
+          427.1,
+          409,
+          336.8,
+          408.8,
+          301.4,
+          362.5,
+          339.9
+        ]
+      },
+      "settingsDomElements": 3668,
+      "cleanRenderLayout": {
+        "medianMs": 22.1,
+        "maxMs": 36.3,
+        "samplesMs": [
+          32.2,
+          36.3,
+          36.2,
+          22.1,
+          15.8,
+          33.6,
+          16.9,
+          18.6,
+          11.5
+        ]
+      },
+      "cleanDomElements": 190,
+      "stateSerialization": [
+        {
+          "decisions": 50,
+          "bytes": 1565042,
+          "medianMs": 32.4,
+          "maxMs": 41.9,
+          "samplesMs": [
+            32.4,
+            34.7,
+            41.9,
+            30.7,
+            32.8,
+            35.8,
+            27.3,
+            19.1,
+            30.4
+          ]
+        },
+        {
+          "decisions": 500,
+          "bytes": 1802207,
+          "medianMs": 21.4,
+          "maxMs": 29.1,
+          "samplesMs": [
+            21.4,
+            29.1,
+            25.6,
+            19.8,
+            21.8,
+            16.1,
+            15.6,
+            18.9,
+            22.1
+          ]
+        },
+        {
+          "decisions": 5000,
+          "bytes": 4196112,
+          "medianMs": 73.3,
+          "maxMs": 93.8,
+          "samplesMs": [
+            58.4,
+            67.2,
+            85.1,
+            60.1,
+            73.6,
+            75.6,
+            72.1,
+            93.8,
+            73.3
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": []
+}

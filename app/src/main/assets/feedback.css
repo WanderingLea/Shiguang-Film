@@ -1,0 +1,28 @@
+/* Material response adds depth inside controls, never moves their hit rectangles. */
+.feedback-settings h3{font-size:14px;margin:24px 0 12px;font-weight:500}
+.feedback-modes{display:flex;gap:8px}
+.feedback-modes button{flex:1;min-width:0;padding:12px 6px;border:1px solid var(--line);border-radius:4px;background:var(--panel);color:var(--text);box-shadow:inset 0 1px #fff5,0 2px 2px #0002}
+.feedback-modes button.active{box-shadow:inset 0 2px 4px #0003;border-color:var(--mint);color:var(--mint)}
+:root[data-design=museum] .feedback-modes button{border-radius:0;box-shadow:none}
+:root[data-design=museum] .feedback-modes button.active{border-bottom:3px solid var(--mint)}
+:root[data-design=viewer] .feedback-modes button{background:linear-gradient(#d4ddd2,#aebdac);color:#344b40;border-color:#8a9a88}
+:root:not([data-theme=light])[data-design=viewer] .feedback-modes button{background:linear-gradient(#303e35,#1d2822);color:#c4d2bd}
+:root[data-feedback-motion=full] button.is-pressed svg{filter:drop-shadow(0 -1px 0 #0003)}
+:root[data-feedback-motion=full] .switch:after{transition:transform 180ms cubic-bezier(.22,.8,.3,1),left 180ms cubic-bezier(.22,.8,.3,1),box-shadow 180ms}
+:root[data-feedback-motion=off] *, :root[data-feedback-motion=off] *::before,:root[data-feedback-motion=off] *::after{animation-duration:0s!important;transition-duration:0s!important;scroll-behavior:auto!important}
+:root[data-feedback-motion=gentle] *, :root[data-feedback-motion=gentle] *::before,:root[data-feedback-motion=gentle] *::after{animation-duration:.1s!important;transition-duration:.1s!important;scroll-behavior:auto!important}
+@media(prefers-reduced-motion:reduce){.feedback-settings *, .feedback-settings *::before,.feedback-settings *::after{transition:none!important;animation:none!important}}
+
+:root[data-feedback-motion=full][data-design=viewer] .album-chip.feedback-file::before{animation:feedback-box-lid 300ms cubic-bezier(.2,.75,.3,1)}
+@keyframes feedback-box-lid{0%{transform:translateY(0)}30%{transform:translateY(-3px)}70%{transform:translateY(-3px)}100%{transform:translateY(0)}}
+/* An inset label slot, sharing the current room's paper/metal palette. */
+.foley-choice{margin:14px 0;color:inherit;border:1px solid #90816c70;border-radius:5px;background:linear-gradient(#0000000d,#ffffff12);box-shadow:inset 0 2px 5px #0002,0 1px 0 #fff3}
+.foley-choice summary{display:flex;align-items:center;gap:12px;padding:12px;cursor:pointer;list-style:none}
+.foley-choice summary::-webkit-details-marker{display:none}
+.foley-choice summary [data-foley-label]{flex:1;text-align:right}
+.foley-choice summary:focus-visible{outline:2px solid #af8860;outline-offset:2px}
+.foley-library{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;padding:0 10px 12px}
+.foley-library button{min-width:0;min-height:40px;padding:7px 3px;border:1px solid var(--line);border-radius:3px;background:var(--panel);color:var(--text);font:inherit;font-size:12px;box-shadow:inset 0 1px #fff3,0 1px 2px #0002}
+.foley-library button[aria-pressed=true]{border-color:var(--mint);color:var(--mint);box-shadow:inset 0 2px 4px #0002}
+[data-design="museum"] .foley-choice{border-radius:1px;border-bottom:3px solid #788d86}
+[data-design="viewer"] .foley-choice{border-color:#63796c80;box-shadow:inset 0 2px 5px #14281f33,0 1px 0 #fff4}

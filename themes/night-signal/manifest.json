@@ -1,0 +1,11 @@
+{
+  "format": "shiguang-theme",
+  "formatVersion": 1,
+  "id": "night-signal",
+  "name": "夜航信号",
+  "version": "1.0.0",
+  "author": "Shiguang contributors",
+  "description": "深蓝仪表、琥珀色刻度和独立检视面板。重排首页与整理控制区，附纸纹资源、图标和机械动画示例。",
+  "base": "viewer",
+  "license": "LicenseRef-MITNC-1.0"
+}

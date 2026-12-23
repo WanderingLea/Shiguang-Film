@@ -1,0 +1,17 @@
+# 第三方声明
+
+项目原创代码、主题、文档和工具使用 **MIT + NO CLAUDE License (`MITNC-1.0` / `LicenseRef-MITNC-1.0`)**。以下第三方内容保留原许可，不被本项目的 `MITNC-1.0` 条款重新授权或限制。
+
+## Noto Serif SC
+
+执行按钮使用 Noto Serif SC Bold 的字符子集。Copyright 2012 Google Inc. All Rights Reserved. SIL Open Font License 1.1。字体来自 Google Fonts，文件、获取地址和 SHA256 记录在 `app/src/main/assets/fonts/README.txt`；许可全文在 `fonts/OFL-NotoSerifSC.txt`。子集采用独立 CSS 家族名 Shiguang Button Serif。
+
+## Ma Shan Zheng
+
+封面“拾光”字形由 Ma Shan Zheng 字体转换为 SVG 轮廓。Copyright 2018 The Ma Shan Zheng Project Authors. SIL Open Font License 1.1。
+
+官方来源：https://github.com/googlefonts/mashanzheng 和 https://github.com/google/fonts/tree/main/ofl/mashanzheng 。许可全文在 `app/src/main/assets/fonts/OFL-MaShanZheng.txt`。只分发两个字的轮廓，不分发整套字体。可用 `scripts/generate_cover_title.py` 和官方字体重新生成；转换不改变原字体许可。
+
+## 工具与设计参考
+
+Android SDK、JDK、Python、Node、Playwright 和可选 fonttools 是构建/验证环境，不打包到应用。默认生成的相册示意图、程序纸纹和图标绘制代码属于项目原创部分。档案及观片器资料仅作研究引用，没有分发第三方参考图片、厂商商标或历史实物扫描。

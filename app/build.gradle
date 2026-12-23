@@ -1,0 +1,7 @@
+plugins { id 'com.android.application' }
+android {
+    namespace 'cn.shiguang.album'
+    compileSdk 35
+    defaultConfig { applicationId 'cn.shiguang.album.film'; minSdk 30; targetSdk 35; versionCode 67; versionName '0.27.0-beta.1' }
+    compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+}

@@ -1,0 +1,36 @@
+/* All presentation surfaces are available; application controls remain live nodes. */
+:root[data-imported-theme=night-signal][data-design]{--bg:#101e2a;--panel:#182b39;--panel2:#213a49;--ink:#e9e4d5;--muted:#b0bdc0;--mint:#e1b665;--line:#3d5662;--gold:#e1b665;--v-shell:#233746;--v-shell-low:#162936;--v-rule:#4b6169;--v-ink:#e6dec5;--v-muted:#a3b4ba;font-family:system-ui,sans-serif}
+:root[data-imported-theme=night-signal][data-design] body,:root[data-imported-theme=night-signal][data-design] #app{background:var(--bg);color:var(--ink)}
+:root[data-imported-theme=night-signal][data-design] :is(.page,.binder-sheet,.top,.review-page,.trash-page,.clean,.actions,.viewer-cover,.sg-ledger){background:var(--bg);color:var(--ink);text-shadow:none;box-shadow:none;border-color:var(--line)}
+:root[data-imported-theme=night-signal][data-design] :is(.brand,.clean-title,.eyebrow,.subtle,.section-title h2,.register-heading,.setting-intro,.info,.info small,.group-body,.group-info,.bottom-note,.view-toggle){color:inherit;text-shadow:none}
+.sg-dashboard{display:grid;gap:18px}.sg-title{padding:24px 4px 18px;border-bottom:2px solid var(--gold)}.sg-title small{color:var(--gold);font-size:9px;letter-spacing:3px}.sg-title h1{font-size:38px;letter-spacing:5px;margin:14px 0}.sg-title p{font-size:12px;color:var(--muted)}
+:root[data-imported-theme=night-signal][data-design] .viewer-home-intro,:root[data-imported-theme=night-signal][data-design] .viewer-home>.section-title{display:none}
+:root[data-imported-theme=night-signal][data-design] :is(.cleanup-mode,.time-tabs button,.setting-segment button,.design-choice,.appearance-option,.secondary,.iconbutton){border:1px solid var(--line);background:#203746;color:#e7e4d6;box-shadow:inset 0 1px #ffffff13,0 2px 0 #091620;text-shadow:none;border-radius:5px}
+:root[data-imported-theme=night-signal][data-design] :is(.cleanup-mode.active,.time-tabs button.active,.setting-segment button.active,.design-choice.active,.appearance-option.active){background:#735c32;color:#fff2c5;border-color:#e0b765;box-shadow:inset 0 2px #f0cb85}
+:root[data-imported-theme=night-signal][data-design] .viewer-inventory{border-color:var(--line);color:var(--ink);margin:0;padding:12px;background:var(--panel)}
+:root[data-imported-theme=night-signal][data-design] .group{background:#223a49;border-color:#58707a;color:var(--ink);border-radius:5px;box-shadow:0 4px 0 #091620}.sg-catalog{padding:5px 0 16px}
+:root[data-imported-theme=night-signal][data-design] .group-body{background:#203442}.sg-console{height:100%;display:flex;flex-direction:column;gap:7px;min-height:0}.sg-console>.top{flex-shrink:0}.sg-console>.photo-stage{flex:1;min-height:230px}.sg-controls{display:flex;flex-direction:column;gap:6px;flex-shrink:0}.sg-console>.proceed-bar{flex-shrink:0}
+:root[data-imported-theme=night-signal][data-design] .mounted-viewer{border-radius:8px;background:linear-gradient(110deg,#304651,#182c38);box-shadow:inset 0 1px #668087,0 3px 4px #0007}
+:root[data-imported-theme=night-signal][data-design] .viewer-optics{border-radius:8px;background:#f3e7cb;box-shadow:inset 0 0 16px #9b7b42;--lens-radius:8px}
+:root[data-imported-theme=night-signal][data-design] .lens-corner,:root[data-imported-theme=night-signal][data-design] .lens-edge{display:none}
+:root[data-imported-theme=night-signal][data-design] .viewer-optics:after{display:none}
+:root[data-imported-theme=night-signal][data-design] .clean .light-surface{background:#f4ecd7}
+:root[data-imported-theme=night-signal][data-design] .adaptive-mount{border-radius:3px;background:#f6f0df url('assets/paper.png');box-shadow:0 3px 5px #594a2e55,inset 0 0 0 1px #b9ab8a}
+:root[data-imported-theme=night-signal][data-design] .adaptive-mount:before,:root[data-imported-theme=night-signal][data-design] .adaptive-mount:after{background:#ba8444;height:13px}
+.sg-feed-indicator{position:absolute;right:58px;top:14px;width:18px;height:3px;background:#f6c46a;border-radius:2px;box-shadow:0 0 5px #f6c46a77;pointer-events:none}
+:root[data-imported-theme=night-signal][data-design] .viewer-nav{background:linear-gradient(#526674,#2c414d)}
+:root[data-imported-theme=night-signal][data-design] .album-chip:not(.more){background:linear-gradient(#536775,#2d4553);border-color:#718792;box-shadow:inset 0 -3px #172e3b}
+:root[data-imported-theme=night-signal][data-design] .album-chip:not(.more):before{background:linear-gradient(#7e939c,#526c7b);border-color:#86969a;box-shadow:inset 0 1px #c4ccd0}
+:root[data-imported-theme=night-signal][data-design] .album-chip .box-label{background:#ded8bd;border-color:#a1a38c;color:#253947}
+:root[data-imported-theme=night-signal][data-design] .sg-controls .actions{padding:7px;border:1px solid var(--line);border-radius:5px;background:#172b38}.sg-settings-board{min-height:100%;color:var(--ink)}.sg-settings-content{padding:0 4px}
+:root[data-imported-theme=night-signal][data-design] :is(.setting-row,.review-card,.review-stat,.review-group,.trash-source-tabs,.performance-card,.appearance-panel,.theme-import-panel){background:var(--panel);color:var(--ink);border-color:var(--line);text-shadow:none}
+:root[data-imported-theme=night-signal][data-design] .binder-rings{display:none}
+:root[data-imported-theme=night-signal][data-design] #dialog{background:#1c303e;border:2px solid #ac8a50;color:#eee6d3;box-shadow:0 15px 60px #0009;border-radius:8px;text-shadow:none}
+:root[data-imported-theme=night-signal][data-design] #dialog :is(h2,p,small){color:inherit;text-shadow:none}.sg-dialog-body{padding:2px}
+:root[data-imported-theme=night-signal][data-design] .viewer-cover{background:radial-gradient(ellipse at 40% 15%,#395363,#101d28 75%);border-color:#596b75}.viewer-cover .viewer-case-badge{color:var(--ink)}
+:root[data-imported-theme=night-signal][data-design][data-theme=light]{--bg:#dae0df;--panel:#e8ebe4;--ink:#263f4b;--muted:#526b74;--line:#9dabad}
+:root[data-imported-theme=night-signal][data-design][data-theme=black]{--bg:#000;--panel:#101a21;--line:#33434b}
+@media(max-height:740px){.sg-console{gap:4px}.sg-console>.photo-stage{min-height:220px}.sg-controls{gap:3px}}
+
+:root[data-imported-theme=night-signal][data-design] :is(.sleeve-label,.sleeve-label strong,.sleeve-group .group-info){color:var(--ink);background:transparent;text-shadow:none}
+:root[data-imported-theme=night-signal][data-design] .sg-dashboard>.section-title{display:none}

@@ -1,0 +1,99 @@
+/* Five original print layouts. Shared variables keep the full slide and feed identical. */
+:root[data-design=viewer]:is([data-mount-mode=harmony],[data-mount-mode=contrast]) :is(.adaptive-mount,.feed-mount)[data-mount-style]{
+  --mount-band:26px;--mount-rim:9px;--mount-line:2px;--mount-corner:38px;
+  background-color:var(--mount-paper,#f3efe8);
+  background-image:var(--mount-print),repeating-linear-gradient(0deg,#815b2a06 0 1px,transparent 1px 3px),linear-gradient(125deg,#fff8,transparent 45%,var(--mount-shade,#e1d9cc));
+  border-color:var(--mount-deep,#74614e);
+}
+:root[data-design=viewer]:is([data-mount-mode=harmony],[data-mount-mode=contrast]) .adaptive-mount[data-mount-style]{box-shadow:inset 0 0 0 1px var(--mount-deep),inset 0 2px #fff9,inset 0 -2px #0002,0 3px 6px #324c3038}
+:root[data-design=viewer]:is([data-mount-mode=harmony],[data-mount-mode=contrast]) .adaptive-mount[data-mount-style]:before,
+:root[data-design=viewer]:is([data-mount-mode=harmony],[data-mount-mode=contrast]) .adaptive-mount[data-mount-style]:after{display:none}
+:root[data-design=viewer]:is([data-mount-mode=harmony],[data-mount-mode=contrast]) .feed-mount[data-mount-style]{--mount-band:8px;--mount-rim:3px;--mount-line:1px;--mount-corner:9px}
+[data-mount-style=band]{--mount-print:linear-gradient(to top,var(--mount-soft) 0 var(--mount-band),transparent var(--mount-band)),linear-gradient(to right,var(--mount-accent) 0 var(--mount-rim),transparent var(--mount-rim) calc(100% - var(--mount-rim)),var(--mount-accent) calc(100% - var(--mount-rim)))}
+[data-mount-style=rule]{--mount-print:linear-gradient(to right,transparent var(--mount-rim),var(--mount-accent) var(--mount-rim) calc(var(--mount-rim) + var(--mount-line)),transparent calc(var(--mount-rim) + var(--mount-line)) calc(100% - var(--mount-rim) - var(--mount-line)),var(--mount-accent) calc(100% - var(--mount-rim) - var(--mount-line)) calc(100% - var(--mount-rim)),transparent calc(100% - var(--mount-rim))),linear-gradient(to bottom,var(--mount-soft) 0 3px,transparent 3px calc(100% - var(--mount-band)),var(--mount-soft) calc(100% - var(--mount-band)))}
+[data-mount-style=stripe]{--mount-print:linear-gradient(to right,transparent var(--mount-rim),var(--mount-paper) var(--mount-rim) calc(100% - var(--mount-rim)),transparent calc(100% - var(--mount-rim))),repeating-linear-gradient(45deg,var(--mount-accent) 0 calc(var(--mount-line)*2),var(--mount-soft) calc(var(--mount-line)*2) calc(var(--mount-line)*4))}
+[data-mount-style=corners]{--mount-print:conic-gradient(from 0deg at var(--mount-corner) var(--mount-band),transparent 0 75%,var(--mount-soft) 0),conic-gradient(from 180deg at calc(100% - var(--mount-corner)) calc(100% - var(--mount-band)),transparent 0 75%,var(--mount-soft) 0),linear-gradient(to right,var(--mount-accent) 0 var(--mount-line),transparent var(--mount-line) calc(100% - var(--mount-line)),var(--mount-accent) calc(100% - var(--mount-line)))}
+[data-mount-style=label]{--mount-print:linear-gradient(to bottom,var(--mount-soft) 0 var(--mount-band),transparent var(--mount-band)),linear-gradient(to top,var(--mount-soft) 0 3px,transparent 3px),linear-gradient(to right,transparent 0 var(--mount-rim),var(--mount-accent) var(--mount-rim) calc(var(--mount-rim) + var(--mount-line)),transparent calc(var(--mount-rim) + var(--mount-line)))}
+:root[data-design=viewer]:is([data-mount-mode=harmony],[data-mount-mode=contrast]) .adaptive-mount .film-edge-label{color:var(--mount-ink);text-shadow:none}
+:root[data-design=viewer]:is([data-mount-mode=harmony],[data-mount-mode=contrast]) .adaptive-mount .film-shooting{color:var(--mount-shooting);text-shadow:none}
+:root[data-design=viewer]:is([data-mount-mode=harmony],[data-mount-mode=contrast]) .feed-mount small{color:var(--mount-ink)}
+.mount-settings{margin:22px 0 28px;padding:18px 14px;border:1px solid #7e8e7959;border-radius:9px;background:linear-gradient(#ffffff0a,#00000006);box-shadow:inset 0 1px #ffffff29,0 2px 4px #00000012}
+.mount-settings h2{margin:0 0 8px}.mount-settings p{font-size:13px;line-height:1.7;margin:8px 0 14px}
+.mount-options{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.mount-option{display:flex;align-items:center;flex-direction:column;min-width:0;padding:10px 3px;gap:5px;border:1px solid #71826b66;border-radius:6px}
+.mount-option strong{font-size:13px;font-weight:500}.mount-option small{font-size:10px;opacity:.78;white-space:normal;line-height:1.5}
+.mount-option.active{box-shadow:inset 0 0 0 2px #778f80,0 1px 2px #0003}
+.mount-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:10px 0 12px}
+.mount-card{display:flex;flex-direction:column;align-items:center;min-width:0;padding:11px 4px;gap:8px;border:1px solid #71826b66;border-radius:7px;background:linear-gradient(#ffffff16,#00000008);color:inherit;box-shadow:inset 0 1px #ffffff30,0 1px 2px #0001}
+.mount-card strong{font-size:12px;font-weight:550;white-space:nowrap}
+.mount-card.active{border-color:#778f80;box-shadow:inset 0 0 0 2px #778f80,0 2px 4px #0003}
+.mount-swatch{display:block;width:40px;height:31px;border:1px solid #8b9277;border-radius:5px;padding:6px 7px 8px;background:linear-gradient(to top,#a8b7a2 0 8px,#eceee3 8px);box-shadow:inset 0 1px #fff9,0 1px 2px #0002}
+.mount-swatch:after{content:'';display:block;height:100%;background:linear-gradient(140deg,#88aba3 35%,#53685d 36% 57%,#b6a780 58%)}
+.swatch-contrast{background:linear-gradient(to top,#c7a3b6 0 8px,#f3e9e8 8px)}.swatch-original{background:linear-gradient(to top,#dea33f 0 8px,#f7eedb 8px)}
+.swatch-dynamic{background:linear-gradient(135deg,#f3e9e8 30%,#a8b7a2 30% 65%,#c7a3b6 65%)}.swatch-classic{border-color:#a7353f;background:linear-gradient(to top,#edb044 0 8px,#fcf4e1 8px)}
+:root[data-theme=black] .mount-settings,:root[data-theme=black] .mount-card{background:#000}
+
+.mount-imprint{display:none}
+.mount-default{display:flex;align-items:center;gap:12px;margin:4px 0 12px}.mount-default .mount-swatch{flex:none}.mount-default p{margin:0}
+.mount-switch-row{display:flex;align-items:center;gap:14px;padding:16px 0;border-top:1px solid #78877944}
+.mount-switch-row>span{flex:1;min-width:0}.mount-switch-row strong{font-size:14px;font-weight:600}
+.mount-switch-row small{display:block;font-size:12px;line-height:1.7;margin-top:5px;opacity:.76}
+.mount-switch-row .switch{flex:none;min-width:42px;width:42px;margin:0}
+.mount-options{grid-template-columns:repeat(2,minmax(0,1fr));margin-bottom:14px}
+.classic-catalog{display:flex;flex-wrap:wrap;gap:8px 12px;margin:0 0 12px;font-size:11px;line-height:1.6}
+.classic-catalog>span{display:flex;align-items:center;gap:5px}.classic-catalog i{width:16px;height:13px;border:2px solid var(--print);border-radius:2px;background:var(--stock);box-shadow:0 1px 2px #0002}
+
+/* Physical mount editions. Print and stock never derive from the photograph in this mode.
+   Scans: Ness collection m16 / m15 / m01 / m04 / m32. Only the paper is styled. */
+:root[data-design=viewer][data-mount-mode=realistic] :is(.adaptive-mount,.feed-mount){
+  --classic-rim:8px;--classic-grain:3px;
+  background-color:var(--classic-paper,#f5eddd);
+  background-image:var(--classic-pattern,linear-gradient(transparent,transparent)),url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%27128%27%20height%3D%27128%27%3E%3Cfilter%20id%3D%27n%27%3E%3CfeTurbulence%20type%3D%27fractalNoise%27%20baseFrequency%3D%27.78%27%20numOctaves%3D%273%27%20stitchTiles%3D%27stitch%27%20seed%3D%277%27%2F%3E%3CfeColorMatrix%20type%3D%27matrix%27%20values%3D%270%200%200%200%20.22%200%200%200%200%20.17%200%200%200%200%20.10%200%200%200%20.16%200%27%2F%3E%3C%2Ffilter%3E%3Crect%20width%3D%27100%25%27%20height%3D%27100%25%27%20filter%3D%27url%28%23n%29%27%2F%3E%3C%2Fsvg%3E"),radial-gradient(ellipse at 30% 15%,#ffffff18,transparent 70%),linear-gradient(130deg,#fff2,transparent 46%,var(--classic-shade));
+  border-radius:3px;border-color:#8a7b6288;
+}
+:root[data-design=viewer][data-mount-mode=realistic] .adaptive-mount{padding-top:52px;padding-bottom:44px;box-shadow:inset 0 0 0 1px #655b4766,inset 0 2px #fff7,inset 0 -2px #64533d44,0 3px 5px #0003}
+:root[data-design=viewer][data-mount-mode=realistic] .feed-mount{padding-top:7px;padding-bottom:11px;--classic-rim:1.5px;--classic-grain:2px;border-radius:1px}
+:root[data-design=viewer][data-mount-mode=realistic] .adaptive-mount:before,
+:root[data-design=viewer][data-mount-mode=realistic] .adaptive-mount:after{display:none}
+:root[data-design=viewer][data-mount-mode=realistic] .mount-imprint{display:block;position:absolute;inset:0;border-radius:inherit;pointer-events:none;color:var(--classic-print);text-shadow:.3px 0 #723a2833}
+.mount-brand{position:absolute;top:11px;left:22px;right:22px;text-align:center;font:800 11px/13px Arial,sans-serif;letter-spacing:2px;white-space:nowrap}
+.mount-brand small{display:block;font:700 7px/8px Arial,sans-serif;letter-spacing:1.1px}
+.mount-brand small:empty{display:none}
+.mount-reverse-brand{position:absolute;bottom:24px;left:23px;right:23px;text-align:center;font:700 8px/10px Arial,sans-serif;letter-spacing:1.8px;transform:rotate(180deg);white-space:nowrap}
+.mount-corner-brand{display:none}
+:root[data-design=viewer][data-mount-mode=realistic] .slide-frame .film-edge-label{bottom:8px;min-height:12px;color:#29251f;text-shadow:none}
+:root[data-design=viewer][data-mount-mode=realistic] .slide-frame .film-shooting{top:31px;bottom:auto;min-height:0;max-height:20px;font-size:9px;line-height:10px;color:#7f202b;overflow:hidden;flex-wrap:wrap}
+:root[data-design=viewer][data-mount-mode=realistic] .feed-mount .mount-brand{top:1px;left:3px;right:3px;font-size:3px;line-height:4px;letter-spacing:.3px}
+:root[data-design=viewer][data-mount-mode=realistic] .feed-mount .mount-brand small{display:none}
+:root[data-design=viewer][data-mount-mode=realistic] .feed-mount .mount-reverse-brand{display:none}
+:root[data-design=viewer][data-mount-mode=realistic] .feed-mount small:not(.mount-brand small){bottom:2px;color:#29251f}
+[data-classic-style=kodak-red]{--classic-pattern:linear-gradient(to right,var(--classic-print) 0 var(--classic-rim),transparent var(--classic-rim) calc(100% - var(--classic-rim)),var(--classic-print) calc(100% - var(--classic-rim))),linear-gradient(to bottom,var(--classic-print) 0 var(--classic-rim),transparent var(--classic-rim) calc(100% - var(--classic-rim)),var(--classic-print) calc(100% - var(--classic-rim)))}
+[data-classic-style=ansco]{--classic-pattern:repeating-linear-gradient(to bottom,transparent 0 10px,#aa5545b0 10px 11px,transparent 11px 12px)}
+[data-classic-style=ansco] :is(.mount-brand,.mount-reverse-brand){background:var(--classic-paper);box-shadow:0 0 3px 2px var(--classic-paper);left:25px;right:25px;letter-spacing:2.5px;font-weight:900}
+:root[data-mount-mode=realistic] [data-classic-style=ansco] .film-edge-label{background:var(--classic-paper)}
+:root[data-design=viewer][data-mount-mode=realistic] .feed-mount[data-classic-style=ansco]{--classic-pattern:repeating-linear-gradient(to bottom,transparent 0 3px,#aa554599 3px 3.5px,transparent 3.5px 4px)}
+:root[data-design=viewer][data-mount-mode=realistic] .feed-mount[data-classic-style=ansco] .mount-brand{left:4px;right:4px;box-shadow:none;letter-spacing:.3px}
+[data-classic-style=kodak-gold]{--classic-pattern:linear-gradient(to top,#edb044 0 44px,transparent 44px)}
+:root[data-design=viewer][data-mount-mode=realistic] .adaptive-mount[data-classic-style=kodak-gold]{border-radius:18px}
+:root[data-design=viewer][data-mount-mode=realistic] .feed-mount[data-classic-style=kodak-gold]{border-radius:5px;--classic-pattern:linear-gradient(to top,#edb044 0 11px,transparent 11px)}
+[data-classic-style=kodak-gold] .mount-brand{top:7px;font-size:15px;letter-spacing:-.4px;line-height:15px}
+[data-classic-style=kodak-gold] .mount-brand small{letter-spacing:1px;font-size:8px}
+[data-classic-style=kodak-gold] .mount-reverse-brand,[data-classic-style=kodak-corner] .mount-reverse-brand{display:none}
+[data-classic-style=kodak-gold] .mount-corner-brand{display:block;position:absolute;right:14px;bottom:24px;padding:0 4px;background:#423f2c;color:#fff6db;font:700 11px/14px Arial,sans-serif;letter-spacing:-.4px}
+:root[data-design=viewer][data-mount-mode=realistic] .adaptive-mount[data-classic-style=kodak-gold]:before,
+:root[data-design=viewer][data-mount-mode=realistic] .adaptive-mount[data-classic-style=kodak-gold]:after{display:block;bottom:44px;left:3px;width:19px;height:74px;background:linear-gradient(to top,#e7a53b 0 16px,transparent 16px 20px,#e9ab40 20px 32px,transparent 32px 36px,#edaf45 36px 45px,transparent 45px 49px,#e8a83d 49px 55px,transparent 55px 59px,#e9a63e 59px 63px,transparent 63px 67px,#e9a63e 67px 69px,transparent 69px)}
+:root[data-design=viewer][data-mount-mode=realistic] .adaptive-mount[data-classic-style=kodak-gold]:after{left:auto;right:3px}
+[data-classic-style=kodak-corner]{--classic-pattern:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='130' height='44' viewBox='0 0 130 44'%3E%3Cpath d='M0 44L71 17Q111 30 130 0V44Z' fill='%23b74d4b'/%3E%3Cpath d='M0 44L82 24Q113 33 130 5V44Z' fill='%23efbe56'/%3E%3C/svg%3E")}
+:root[data-design=viewer][data-mount-mode=realistic] [data-classic-style=kodak-corner]{background-repeat:no-repeat,repeat,repeat,no-repeat;background-position:right bottom,0 0,0 0,0 0;background-size:130px 44px,auto,auto,auto}
+[data-classic-style=kodak-corner] .mount-brand{top:7px;font-family:Georgia,'Times New Roman',serif;font-size:15px;line-height:15px;letter-spacing:0}
+[data-classic-style=kodak-corner] .mount-corner-brand{display:block;position:absolute;bottom:23px;right:12px;font:700 12px/14px Georgia,'Times New Roman',serif}
+:root[data-design=viewer][data-mount-mode=realistic] .feed-mount[data-classic-style=kodak-corner]{background-size:22px 11px,auto,auto,auto}
+:root[data-design=viewer][data-mount-mode=realistic] .feed-mount .mount-corner-brand{display:none}
+[data-classic-style=ektachrome] .mount-brand,[data-classic-style=ektachrome] .mount-reverse-brand{font-weight:600;letter-spacing:2.5px;text-shadow:.3px .2px #2e70884d}
+
+:root[data-design=viewer][data-mount-mode=realistic] .clean .film-track>.viewer-thumb{padding-top:2px;padding-bottom:2px}
+:root[data-design=viewer][data-mount-mode=realistic] .feed-mount{flex-shrink:0}
+/* Android WebView enforces a minimum font size. Render thumbnail printing at 10px,
+   then miniaturise by a constant factor; never scale the main mount's metadata. */
+:root[data-design=viewer][data-mount-mode=realistic] .feed-mount .mount-imprint{overflow:hidden}
+:root[data-design=viewer][data-mount-mode=realistic] .feed-mount[data-classic-style] .mount-brand{left:50%;right:auto;top:1px;width:130px;height:14px;font-size:10px;line-height:12px;letter-spacing:1px;transform:translateX(-50%) scale(.3);transform-origin:50% 0;white-space:nowrap;box-shadow:none;background:none;overflow:hidden}

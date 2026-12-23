@@ -1,0 +1,9 @@
+[
+  {"screen":"home","select":".viewer-home","template":"<div class='sg-dashboard'><sg-slot select=':scope > .top'></sg-slot><section class='sg-title'><small>PERSONAL IMAGE STATION</small><h1>夜航信号</h1><p>整理记忆，等待下一次出发。</p></section><sg-slot select='.viewer-inventory'></sg-slot><sg-slot select='.cleanup-modes'></sg-slot><sg-slot select='.time-tabs'></sg-slot><section class='sg-catalog'><sg-slot select='.groups'></sg-slot></section><sg-slot></sg-slot></div>"},
+  {"screen":"clean","select":".clean","template":"<div class='sg-console'><sg-slot select=':scope > .top'></sg-slot><sg-slot select='.photo-stage'></sg-slot><sg-slot select='.finished'></sg-slot><div class='sg-controls'><sg-slot select='.actions'></sg-slot><sg-slot select='.album-bar'></sg-slot></div><sg-slot select='.proceed-bar'></sg-slot><sg-slot></sg-slot></div>"},
+  {"screen":"clean","select":".photo-stage","template":"<i class='sg-feed-indicator' aria-hidden='true'></i><sg-slot></sg-slot>"},
+  {"screen":"settings","select":".binder-sheet","template":"<div class='sg-settings-board'><sg-slot select=':scope > .top'></sg-slot><sg-slot select='.register-heading'></sg-slot><sg-slot select='.setting-segment'></sg-slot><div class='sg-settings-content'><sg-slot></sg-slot></div></div>"},
+  {"screen":"review","select":".review-page","template":"<div class='sg-ledger'><sg-slot></sg-slot></div>"},
+  {"screen":"trash","select":".trash-page","template":"<div class='sg-ledger'><sg-slot></sg-slot></div>"},
+  {"screen":"dialog","select":"#dialog","template":"<div class='sg-dialog-body'><sg-slot></sg-slot></div>"}
+]
